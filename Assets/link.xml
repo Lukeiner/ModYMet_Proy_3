@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="Unity.Behavior" preserve="all"/>
+  <assembly fullname="NavMeshPlus" preserve="all"/>
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+</linker>

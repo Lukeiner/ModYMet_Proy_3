@@ -2,6 +2,7 @@ using UnityEngine;
 using Unity.Behavior;
 using UnityEngine.AI;
 
+[System.Serializable]
 public class PoliceSensor : MonoBehaviour
 {
     public Transform ladron;

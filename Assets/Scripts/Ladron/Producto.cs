@@ -1,5 +1,7 @@
 using UnityEngine;
 
+[System.Serializable]
+
 public class Producto : MonoBehaviour
 {
     public bool Disponible = true;

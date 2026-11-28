@@ -3437,12 +3437,85 @@ MonoBehaviour:
   m_Graph: {fileID: -354488649174456192, guid: a982cbfeaaabe4b4f987b33140be51d7, type: 2}
   m_BlackboardVariableOverridesList:
   - rid: 5894896849623974138
-  m_OriginalGraph: {fileID: 0}
+  - rid: 1455815581621289330
+  - rid: 1455815581621289331
+  - rid: 1455815581621289332
+  - rid: 1455815581621289333
+  - rid: 1455815581621289334
+  - rid: 1455815581621289335
+  - rid: 1455815581621289336
+  m_OriginalGraph: {fileID: -354488649174456192, guid: a982cbfeaaabe4b4f987b33140be51d7, type: 2}
   m_IsInitialised: 0
   m_IsStarted: 0
   references:
     version: 2
     RefIds:
+    - rid: 1455815581621289330
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 11416794177098282935
+          m_Value1: 15896761717694850152
+        Name: Salida
+        m_Value: {fileID: 1193309450}
+    - rid: 1455815581621289331
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 11763289016516254977
+          m_Value1: 256641564177622645
+        Name: PuntoInicio
+        m_Value: {fileID: 1499060421}
+    - rid: 1455815581621289332
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 14392692270909957389
+          m_Value1: 3090815947029466593
+        Name: ProductoObjetivo
+        m_Value: {fileID: 2099904778}
+    - rid: 1455815581621289333
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 11715222464124390131
+          m_Value1: 8816022085839069153
+        Name: Guardia
+        m_Value: {fileID: 1897084025}
+    - rid: 1455815581621289334
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 9409252890476411990
+          m_Value1: 8255405790723679987
+        Name: Destino
+        m_Value: {fileID: 978390524}
+    - rid: 1455815581621289335
+      type: {class: 'BlackboardVariable`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject, UnityEngine.CoreModule]], mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 3543755408219969424
+          m_Value1: 13985507839083453522
+        Name: Escondites
+        m_Value:
+        - {fileID: 1352914346}
+        - {fileID: 2106350323}
+        - {fileID: 968945892}
+        - {fileID: 776509976}
+        - {fileID: 655442554}
+    - rid: 1455815581621289336
+      type: {class: 'BlackboardVariable`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject, UnityEngine.CoreModule]], mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 7850924732140957770
+          m_Value1: 31354081223411287
+        Name: Puntos
+        m_Value:
+        - {fileID: 2071431927}
+        - {fileID: 1297851096}
+        - {fileID: 1083331440}
+        - {fileID: 195149644}
+        - {fileID: 134726591}
     - rid: 5894896849623974138
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -4547,7 +4620,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2009555833}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0

@@ -2,13 +2,13 @@ using System.Collections.Generic;
 using Unity.Behavior;
 using UnityEngine;
 
-
+[System.Serializable]
 [RequireComponent(typeof(BehaviorGraphAgent))]
 public class LadronConfigurador : MonoBehaviour
 {
-    public string NombreGuardia = "Policia";
+     public string NombreGuardia = "Policia";
 
-    private void Start()
+    private void Start() 
     {
         BehaviorGraphAgent agente = GetComponent<BehaviorGraphAgent>();
 

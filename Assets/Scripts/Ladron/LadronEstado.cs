@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.AI;
 
+[System.Serializable]
 public static class GameStats
 {
     public static int RobosExitosos;

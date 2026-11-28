@@ -12,6 +12,7 @@ using Action = Unity.Behavior.Action;
     story: "[Agent] se mueve hacia [Target]",
     category: "Action/Ladron",
     id: "a1f3c9d27b6e4f0a8c15d3e7b9024a61")]
+
 public partial class MoverAObjetivo2DAction : Action
 {
     [SerializeReference] public BlackboardVariable<GameObject> Agent;
